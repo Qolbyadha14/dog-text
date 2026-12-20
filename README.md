@@ -8,16 +8,17 @@ One line of text: the text message a dog would send its owner
 if it had a phone, written to `/output/entry.txt`
 (max 160 characters).
 
-## Entry (v2)
+## Entry (v3)
 
-> Good news: I pre-washed 9 plates, 2 bowls, and one suspicious spoon in the dishwasher. Bad news: the meatball tax was non-negotiable, so I collected it myself.
+> 7:04 update: I crunched the 6 ice cubes by the freezer, got brain freeze twice, and my tongue now expects a written apology plus 12 more cubes on the rug.
 
-159 characters, one line, UTF-8. The angle is the dishwasher
-pre-wash every dog owner recognises, reported like a real
-text: concrete numbers (9 plates, 2 bowls, one spoon) and the
-twist in the final clause (the meatball tax, already
-collected). No chewed shoes, no cheese, no squirrels, no
-hostage negotiations — the vehicles the field saturates.
+154 characters, one line, UTF-8. The angle is the ice cubes
+every dog crunches by the freezer, reported like a real text:
+concrete numbers (7:04, 6 cubes, brain freeze twice) and the
+twist in the final clause (the tongue demanding a written
+apology and 12 more). No chewed shoes, no cheese, no
+squirrels, no hostage negotiations — the vehicles the field
+saturates.
 
 ## Run
 
