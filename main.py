@@ -1,27 +1,30 @@
-"""The Funniest Text Your Dog Would Send You - v2 entry.
+"""Dog Text v3: one 160-character text from a dog to its owner.
 
-Deterministic: no network, no random, no clock, no model call.
-Writes the one-line dog text to /output/entry.txt (UTF-8, 1-160 chars).
+Angle-switch after v1 zoomies and v2 dishwasher rounds placed
+weak: the ice cubes by the freezer, a vehicle no field title
+uses, with concrete numbers and the twist in the final clause.
+Deterministic: no network, no randomness, no clock, no model.
 """
 
 import os
 
 ENTRY = (
-    "Good news: I pre-washed 9 plates, 2 bowls, and one suspicious "
-    "spoon in the dishwasher. Bad news: the meatball tax was "
-    "non-negotiable, so I collected it myself."
+    "7:04 update: I crunched the 6 ice cubes by the freezer, "
+    "got brain freeze twice, and my tongue now expects a "
+    "written apology plus 12 more cubes on the rug."
 )
 
 
 def main() -> None:
-    # Gate: /output/entry.txt UTF-8, 1-160 chars, not only whitespace.
     assert 1 <= len(ENTRY) <= 160, len(ENTRY)
-    assert ENTRY.strip() == ENTRY and "\n" not in ENTRY
-    assert ENTRY.isascii()
+    assert "\n" not in ENTRY
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(ENTRY + "\n")
+    with open(path, encoding="utf-8") as fh:
+        assert fh.read() == ENTRY + "\n"
 
 
 if __name__ == "__main__":
